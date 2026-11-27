@@ -1,0 +1,203 @@
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jardines Polinizadores: Vida y Color</title>
+    <style>
+        :root {
+            --primary-color: #2e7d32;
+            --secondary-color: #81c784;
+            --light-bg: #f1f8e9;
+            --text-color: #333333;
+            --card-bg: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--light-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+            padding: 15px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 25px 15px;
+            text-align: center;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 1.8rem;
+            margin-bottom: 8px;
+        }
+
+        header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        section {
+            background: var(--card-bg);
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 12px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 5px;
+        }
+
+        p, ul {
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 6px;
+        }
+
+        /* Contenedores multimedia */
+        .media-container {
+            text-align: center;
+            margin-top: 15px;
+        }
+
+        /* Galería de 3 imágenes */
+        .image-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 15px;
+            margin-top: 15px;
+        }
+
+        @media (min-width: 600px) {
+            .image-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        .image-box {
+            background: #fafafa;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        img, video {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 6px;
+            border: 2px dashed var(--secondary-color);
+        }
+
+        audio {
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .placeholder-text {
+            font-size: 0.8rem;
+            color: #666;
+            font-style: italic;
+            margin-top: 8px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            font-size: 0.85rem;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌱 Jardines Polinizadores</h1>
+        <p>Pequeños espacios que generan grandes impactos ecológicos</p>
+    </header>
+
+    <main>
+        <!-- Sección: ¿Qué es y para qué sirve? -->
+        <section>
+            <h2>¿Qué es y para qué sirve?</h2>
+            <p>Un jardín polinizador es un espacio verde diseñado específicamente con plantas nativas que proporcionan alimento (néctar y polen) y refugio a polinizadores como abejas, mariposas, colibríes y escarabajos.</p>
+            <p><strong>¿Para qué sirve?</strong> Su función principal es sostener las poblaciones de especies polinizadoras que se encuentran amenazadas, garantizando la reproducción de plantas silvestres y cultivos agrícolas esenciales para la seguridad alimentaria.</p>
+          
+            <div class="image-grid">
+                <div class="image-box">
+                    <img src="imagen1.jpg" alt="Flores y polinizadores">
+                    <p class="placeholder-text"></p>
+                </div>
+                <div class="image-box">
+                    <img src="imagen2.jpg" alt="foto del jardin">
+                    <p class="placeholder-text"></p>
+                </div>
+                <div class="image-box">
+                    <img src="imagen3.jpg" alt="Diseño de jardín">
+                    <p class="placeholder-text"></p>
+                </div>
+            </div>
+        </section>
+
+  
+        <section>
+            <h2>Ventajas de los Jardines Polinizadores</h2>
+            <ul>
+                <li><strong>Biodiversidad urbana y rural:</strong> Atraen y protegen fauna benéfica en cualquier entorno.</li>
+                <li><strong>Mejora en cosechas:</strong> Incrementan la producción de frutas, verduras y semillas gracias a una polinización más eficiente.</li>
+                <li><strong>Belleza paisajística:</strong> Aportan color, vida y dinamismo visual a los espacios donde se implementan.</li>
+                <li><strong>Bajo mantenimiento:</strong> Al utilizar plantas locales, requieren menos agua y cuidados complejos.</li>
+            </ul>
+        </section>
+
+        
+        <section>
+            <h2>Galería Multimedia</h2>
+            
+            <p><strong>Video explicativo o demostrativo:</strong></p>
+            <div class="media-container">
+                <video controls>
+                    <source src="video1.mp4" type="video/mp4">
+                    
+                </video>
+                <p class="placeholder-text"></p>
+            </div>
+
+            <p style="margin-top: 20px;"><strong></strong></p>
+            <div class="media-container">
+
+
+              
+                </audio>
+                <p class="placeholder-text"></p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto ecológico y educativo &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
